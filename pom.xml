@@ -22,11 +22,11 @@
     <parent>
         <groupId>org.apache.camel.springboot</groupId>
         <artifactId>spring-boot</artifactId>
-        <version>4.22.1-SNAPSHOT</version>
+        <version>4.22.1.redhat-00020</version>
     </parent>
     <groupId>org.apache.camel.springboot.example</groupId>
     <artifactId>examples</artifactId>
-    <version>4.22.1-SNAPSHOT</version>
+    <version>4.22.1.redhat-00001</version>
     <name>Camel SB :: Examples</name>
     <description>Camel Examples</description>
     <packaging>pom</packaging>
@@ -100,29 +100,10 @@
         <module>xml-import</module>
     </modules>
     <repositories>
-        <repository>
-            <id>apache.snapshots</id>
-            <url>https://repository.apache.org/snapshots/</url>
-            <name>Apache Snapshot Repo</name>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-        </repository>
+        
     </repositories>
     <pluginRepositories>
-        <pluginRepository>
-            <id>apache.snapshots</id>
-            <url>https://repository.apache.org/snapshots/</url>
-            <snapshots>
-                <enabled>true</enabled>
-            </snapshots>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-        </pluginRepository>
+        
     </pluginRepositories>
     <build>
         <plugins>
@@ -139,7 +120,7 @@
                 <artifactId>camel-package-maven-plugin</artifactId>
                 <version>${camel-community-version}</version>
                 <configuration>
-                    <startingFolder/>
+                    <startingFolder />
                     <filter>spring-boot</filter>
                 </configuration>
                 <executions>
@@ -355,3 +336,6 @@
         </profile>
     </profiles>
 </project>
+<!--
+Modified by POM Manipulation Extension for Maven 5.10 ( SHA: ff6cf971c8a1da22fc5bc801f3ee439ae300adc3 )
+-->
