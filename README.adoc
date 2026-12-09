@@ -39,7 +39,7 @@ Number of Examples: 68 (0 deprecated)
 
 | link:webhook/README.adoc[Webhook] (webhook) | Advanced | Example on how to use the Camel Webhook component
 
-| link:medical-claim-adjudication/README.adoc[Medical Claim Adjudication] (medical-claim-adjudication) | AI | Kafka-driven claim evaluation using Camel OpenAI, shared AI tools exposed through MCP, and JDBC
+| link:medical-claim-adjudication/README.adoc[Medical Claim Adjudication] (medical-claim-adjudication) | AI | Kafka-driven claim evaluation with Camel OpenAI, reusable AI tools exposed through MCP, and JDBC
 
 | link:milvus/readme.adoc[Milvus] (milvus) | AI | An example showing vector similarity search on European cities using Camel OpenAI and Milvus
 
