@@ -17,6 +17,7 @@
 package org.apache.camel.example.springboot.docling;
 
 import org.apache.camel.builder.RouteBuilder;
+import org.apache.camel.model.dataformat.JsonLibrary;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -38,6 +39,7 @@ public class DoclingServeRoute extends RouteBuilder {
             .routeId("document-metadata-extractor")
             .log("Extracting metadata from: ${header.CamelFileName}")
             .to("docling:EXTRACT_STRUCTURED_DATA?useDoclingServe=true&doclingServeUrl={{docling.serve.url}}&outputFormat=json&contentInBody=true")
+            .marshal().json(JsonLibrary.Jackson)
             .log("Metadata extracted from: ${header.CamelFileName}")
             .setHeader("CamelFileName", simple("${file:name.noext}.json"))
             .to("file:{{output.directory}}/metadata")

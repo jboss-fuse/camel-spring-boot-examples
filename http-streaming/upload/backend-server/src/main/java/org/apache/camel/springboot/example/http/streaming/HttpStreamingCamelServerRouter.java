@@ -27,7 +27,7 @@ public class HttpStreamingCamelServerRouter extends RouteBuilder {
 				.put("/test").to("direct:backend");
 
 		from("direct:backend")
-				.toD("file:{{file.output.dir}}?fileName={{file.output.name}}")
+				.to("file:{{file.output.dir}}?fileName={{file.output.name}}")
 				.log("done streaming")
 				.setBody(constant("done"));
 	}
