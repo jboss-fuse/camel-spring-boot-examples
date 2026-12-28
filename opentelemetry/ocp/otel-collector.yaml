@@ -17,6 +17,10 @@ spec:
         headers:
           X-Scope-OrgID: application
         tls:
+          # Demo only: the certificate of the Tempo gateway is not verified, although the token of the service account
+          # is sent to it. In production, remove this option, set
+          # ca_file: /var/run/secrets/kubernetes.io/serviceaccount/service-ca.crt
+          # and use the full name of the service (<service>.<namespace>.svc) in the endpoint.
           insecure_skip_verify: true
       prometheus:
         endpoint: '0.0.0.0:8889'

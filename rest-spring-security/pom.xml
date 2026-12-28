@@ -240,7 +240,7 @@
                                     <alias>app</alias>
                                     <name>csb-app</name>
                                     <build>
-                                        <from>eclipse-temurin:17.0.8.1_1-jre-alpine</from>
+                                        <from>eclipse-temurin:17-jre</from>
                                         <assemblies>
                                             <assembly>
                                                 <descriptorRef>artifact</descriptorRef>
