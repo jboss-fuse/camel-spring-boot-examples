@@ -17,7 +17,6 @@ scrape_configs:
       bearer_token_file: /var/run/secrets/kubernetes.io/serviceaccount/token
       tls_config:
         ca_file: /var/run/secrets/kubernetes.io/serviceaccount/ca.crt
-        insecure_skip_verify: true
       relabel_configs:
         - separator: ;
           regex: __meta_kubernetes_node_label_(.+)

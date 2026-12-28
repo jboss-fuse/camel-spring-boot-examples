@@ -1,9 +1,7 @@
 package org.apache.camel.springboot.example.httpssl;
 
-import org.apache.camel.support.jsse.FilterParameters;
 import org.apache.camel.support.jsse.KeyManagersParameters;
 import org.apache.camel.support.jsse.KeyStoreParameters;
-import org.apache.camel.support.jsse.SSLContextClientParameters;
 import org.apache.camel.support.jsse.SSLContextParameters;
 import org.apache.camel.support.jsse.TrustManagersParameters;
 
@@ -50,17 +48,10 @@ public class SSLConfiguration {
 		ksp.setResource(truststore);
 		ksp.setPassword(password);
 
-		final FilterParameters filter = new FilterParameters();
-		filter.getInclude().add(".*");
-
-		final SSLContextClientParameters sccp = new SSLContextClientParameters();
-		sccp.setCipherSuitesFilter(filter);
-
 		final TrustManagersParameters tmp = new TrustManagersParameters();
 		tmp.setKeyStore(ksp);
 
 		sslContextParameters.setTrustManagers(tmp);
-		sslContextParameters.setClientParameters(sccp);
 
 		return sslContextParameters;
 	}
